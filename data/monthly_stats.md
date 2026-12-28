@@ -1,23 +1,23 @@
 # 📊 Statistiques Hydrologiques — La Bienne
-*Généré le 2026-11-30*
+*Généré le 2026-12-28*
 
 ## Débits moyens mensuels
 
 | Mois | Moy (m³/s) | Min (m³/s) | Max (m³/s) | Jours |
 |------|------------|------------|------------|-------|
-| 2026-10 (Octobre) | 0.5811 | 0.5 | 0.8 | 2 |
-| 2026-11 (Novembre) | 6.6126 | 0.2 | 48.9 | 30 |
+| 2026-11 (Novembre) | 3.1456 | 0.9 | 7.7 | 5 |
+| 2026-12 (Décembre) | 3.574 | 0.3 | 32.4 | 28 |
 
 ## Débits annuels moyens
-- **2026** : 6.236 m³/s (moyenne sur 32 jours)
+- **2026** : 3.509 m³/s (moyenne sur 33 jours)
 
-## 2026-11
+## 2026-12
 
 | Métrique | Valeur |
 |---|---|
-| Débit moyen | **6.6126 m³/s** |
-| Débit min | 0.2 m³/s |
-| Débit max | 48.9 m³/s |
-| Jours de données | 30 |
+| Débit moyen | **3.574 m³/s** |
+| Débit min | 0.3 m³/s |
+| Débit max | 32.4 m³/s |
+| Jours de données | 28 |
 
-*Actif — mis à jour le 2026-11-30*
+*Actif — mis à jour le 2026-12-28*
